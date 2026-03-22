@@ -1,130 +1,110 @@
-Real-Time Body Pose Detection using MediaPipe & OpenCV
-📌 Overview
+# Real-Time Body Pose Detection (MediaPipe + OpenCV)
 
-This project implements real-time human body pose detection using MediaPipe Pose and OpenCV in Python.
+This project performs real-time human body pose detection using MediaPipe and OpenCV.
+It detects body landmarks from a webcam and tracks movement live.
 
-The system detects 33 body landmarks from a live webcam feed and tracks body movements with high accuracy. It can be extended for fitness tracking, posture correction, sports analytics, and AI-based motion systems.
+---
 
-This project demonstrates practical implementation of Computer Vision and real-time ML models.
+## Features
 
-🚀 Features
+* Real-time body tracking
+* 33 body landmarks
+* Webcam integration
+* Fast and lightweight
+* Accurate pose detection
+* FPS display
 
-✅ Real-time full body tracking
+---
 
-✅ 33 body landmark detection
+## Tech Stack
 
-✅ Live webcam feed integration
+* Python
+* OpenCV
+* MediaPipe
+* NumPy
 
-✅ Fast and lightweight execution
+---
 
-✅ Accurate ML-based pose estimation
+## Project Structure
 
-✅ FPS display support
+* pose_detection.py
+* requirements.txt
+* README.md
+* screenshots/
 
-🛠️ Tech Stack
+---
 
-Python
+## Installation
 
-OpenCV
+Clone the repository:
 
-MediaPipe
-
-NumPy
-
-📂 Project Structure
-mediapipe-body-detection/
-│
-├── pose_detection.py
-├── requirements.txt
-├── README.md
-└── screenshots/
-⚙️ Installation
-1️⃣ Clone the Repository
 git clone https://github.com/your-username/mediapipe-body-detection.git
+
+Go to the folder:
+
 cd mediapipe-body-detection
-2️⃣ Install Dependencies
+
+Install dependencies:
+
 pip install -r requirements.txt
 
-Or install manually:
+Or manually:
 
 pip install opencv-python mediapipe numpy
-▶️ How to Run
+
+---
+
+## Usage
+
+Run the script:
+
 python pose_detection.py
 
-Your webcam will start.
+* Webcam will start
+* Body landmarks will appear
+* Movement is tracked in real time
+* Press **Q** to exit
 
-Body landmarks will be detected in real time.
+---
 
-Press Q to exit.
+## How It Works
 
-🧠 How It Works
+* Webcam captures frames
+* MediaPipe detects 33 body landmarks
+* Each landmark has coordinates
+* OpenCV draws the pose on frames
+* Output updates in real time
 
-MediaPipe Pose uses a pre-trained ML model to detect 33 body landmarks.
+---
 
-OpenCV captures video frames from the webcam.
+## Applications
 
-Each frame is processed and annotated with pose landmarks.
+* Fitness tracking
+* Posture correction
+* Sports analysis
+* Gesture control
+* Motion tracking
 
-Landmark coordinates are used for tracking movement.
+---
 
-The processed output is displayed in real time.
+## Future Improvements
 
-📸 Demo
+* Joint angle calculation
+* Exercise counter
+* Posture alerts
+* GUI dashboard
 
-(Add screenshots or demo GIF here)
+---
 
-Example Output:
+## Learning
 
-Full body skeleton overlay
+* Pose estimation basics
+* Real-time processing
+* Landmark tracking
+* ML model integration
 
-Real-time landmark tracking
+---
 
-FPS counter display
+## Support
 
-📈 Applications
-
-🏋️ Fitness Repetition Counter
-
-🧘 Posture Correction System
-
-🏃 Sports Performance Analysis
-
-🎮 Gesture-Based Gaming
-
-🤖 Human Motion Tracking
-
-🧠 AI-powered Movement Analysis
-
-🔮 Future Improvements
-
-Angle calculation for joint tracking
-
-Exercise repetition counter
-
-Real-time posture alert system
-
-GUI dashboard
-
-Web deployment
-
-📚 Learning Outcomes
-
-Understanding pose estimation models
-
-Real-time video frame processing
-
-Landmark coordinate extraction
-
-Human motion analysis basics
-
-Integrating ML models into applications
-
-👨‍💻 Author
-
-Prashanth
-BCA Student | Data Science Enthusiast
-Building real-world AI & Computer Vision projects
-
-⭐ Support
-
-If you found this helpful, consider giving it a ⭐ on GitHub.
+Give a ⭐ if you like this project
